@@ -1,44 +1,38 @@
-# Oil pump
+# Oil Pump
 
-![Isometric view](images/hero.png)
+3D model and assembly of an oil pump ("Bombinha de Óleo") in SolidWorks.
 
-> Modeled after Project [TODO: project number and name in the book] of *[TODO: book title]* ([TODO: author], [TODO: edition, year]).
+<!-- Add a render or screenshot of the assembly here:
+![Assembly](images/assembly.png)
+-->
 
-## Overview
+## Files
 
-[TODO: 2 to 3 sentences, in your own words, on what this machine does and how it works.]
+- `Montagem Bombinha De Óleo.SLDASM`: full assembly (parts connected with concentric, coincident and parallel mates)
+- 11 part files, `Peca 1` to `Peca 10` and `Peca 12`
 
-## What is in this folder
+## Parts and materials
 
-| Path | Content |
-|---|---|
-| `cad/native/` | SolidWorks parts and assembly (SolidWorks [TODO: version]) |
-| `cad/step/` | STEP export of the assembly, for any CAD software |
-| `cad/stl/` | STL export of the assembly (GitHub previews it in the browser) |
-| `drawings/` | PDF technical drawings generated from the model |
-| `docs/` | Bill of materials and modeling notes |
-| `images/` | Renders, exploded view and section view |
+Materials are the ones assigned in each part file from the SolidWorks material library.
 
-## Bill of materials
-
-| Item | Part | Qty | Material |
+| Part | Name | English | Material |
 |---|---|---|---|
-| 1 | [TODO] | [TODO] | [TODO] |
+| 1 | Corpo | Body | Gray cast iron |
+| 2 | Tampa | Cover | AISI 1020 |
+| 3 | Bucha | Bushing | Aluminum bronze |
+| 4 | Êmbolo | Piston | AISI 1035 steel |
+| 5 | Colar | Collar | AISI 1035 steel |
+| 6 | Bucha | Bushing | Tin bronze |
+| 7 | Bucha | Bushing | Tin bronze |
+| 8 | Eixo | Shaft | AISI 1035 steel |
+| 9 | Vedação | Seal | Neoprene |
+| 10 | Tampão | Plug | AISI 1020 |
+| 12 | Guarnição | Gasket | Neoprene |
 
-## Modeling notes
+## Modeling features
 
-Keep only the lines that apply and are true for this model.
+Threaded holes, guide holes, chamfers, thread reliefs and circular hole patterns, with hole and thread sizes in inches (for example 1/2", 1", 1/4" and 3/16").
 
-- Assembly mates: [TODO: how the assembly is constrained]
-- Interference check: [TODO: result]
-- Total mass: [TODO: value and material assumptions]
+## Tools
 
-## How to open
-
-- SolidWorks: open the `.SLDASM` file in `cad/native/` (SolidWorks [TODO: version] or newer).
-- Other CAD software: import the `.step` file from `cad/step/`.
-- Browser: click the `.stl` file in `cad/stl/` for the 3D preview.
-
-## Source and credit
-
-Design from the book cited above. Modeling, assembly and drawings by Felipe Martins. See the [main README](../README.md) for usage terms.
+SolidWorks
