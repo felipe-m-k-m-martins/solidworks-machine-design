@@ -11,7 +11,7 @@
 
 Open the `.SLDASM` file of each project in SolidWorks with all files of that folder kept together. The assemblies and drawings look for their parts in the same folder, so do not move or rename files individually.
 
-File names are in Portuguese (original project language). Folder names and READMEs are in English.
+File names are in Portuguese (original project language) and mix the spellings "Peca" and "Peça"; they were kept as they are so that the assemblies still find their parts. Folder names and READMEs are in English.
 
 ## Repository structure
 
@@ -23,11 +23,11 @@ solidworks-machine-design/
 ├── oil-pump/
 │   ├── README.md
 │   ├── Montagem Bombinha De Óleo.SLDASM
-│   └── Peca N - <name>.SLDPRT
+│   └── Peca/Peça N - <name>.SLDPRT
 └── vane-compressor/
     ├── README.md
     ├── Montagem.SLDASM
-    ├── Peca N - <name>.SLDPRT
+    ├── Peca/Peça N - <name>.SLDPRT
     └── *.SLDDRW
 ```
 
