@@ -1,44 +1,44 @@
-# Vane compressor
+# Vane Compressor
 
-![Isometric view](images/hero.png)
+3D model, assembly and technical drawings of a rotary vane compressor ("Compressor de Palhetas") in SolidWorks.
 
-> Modeled after Project [TODO: project number and name in the book] of *[TODO: book title]* ([TODO: author], [TODO: edition, year]).
+<!-- Add renders or screenshots here:
+![Assembly](images/assembly.png)
+![Exploded view](images/exploded-view.png)
+-->
 
-## Overview
+## Files
 
-[TODO: 2 to 3 sentences, in your own words, on what this machine does and how it works.]
+- `Montagem.SLDASM`: full assembly, with an exploded view
+- 12 part files: `Peca 1`, `Peca 3`, `Peca 5` to `Peca 14`
+- `Peça 1 - Tampa.SLDDRW`: cover drawing with section view
+- `Peça 14 - Corpo.SLDDRW`: body drawing with section and partial section views
+- `Peça 9 - Bico.SLDDRW`: nozzle drawing with section and partial section views
+- `Vista Explodida.SLDDRW`: exploded view drawing of the assembly
 
-## What is in this folder
+## Parts and materials
 
-| Path | Content |
-|---|---|
-| `cad/native/` | SolidWorks parts and assembly (SolidWorks [TODO: version]) |
-| `cad/step/` | STEP export of the assembly, for any CAD software |
-| `cad/stl/` | STL export of the assembly (GitHub previews it in the browser) |
-| `drawings/` | PDF technical drawings generated from the model |
-| `docs/` | Bill of materials and modeling notes |
-| `images/` | Renders, exploded view and section view |
+Materials are the ones assigned in each part file from the SolidWorks material library. The assembly uses three vanes (part 11), two nozzles (part 9) and socket head cap screws.
 
-## Bill of materials
-
-| Item | Part | Qty | Material |
+| Part | Name | English | Material |
 |---|---|---|---|
-| 1 | [TODO] | [TODO] | [TODO] |
+| 1 | Tampa | Cover | Gray cast iron |
+| 3 | Guarnição | Gasket | not assigned |
+| 5 | Guarnição | Gasket | Neoprene |
+| 6 | Prensa Estopa | Gland | Gray cast iron |
+| 7 | Eixo | Shaft | AISI 1020 |
+| 8 | Guarnição | Gasket | Neoprene |
+| 9 | Bico | Nozzle | AISI 1020 |
+| 10 | Excêntrico | Eccentric | Commercial bronze with lead |
+| 11 | Palheta | Vane | Thornel Mat VMA (library material) |
+| 12 | Mola | Spring | Galvanized steel |
+| 13 | Guarnição | Gasket | Neoprene |
+| 14 | Corpo | Body | Gray cast iron |
 
-## Modeling notes
+## Modeling features
 
-Keep only the lines that apply and are true for this model.
+Helical spring, hexagonal nozzles with machined threads (M12 and M15 sketches), threaded holes (#10-24 and 5/16-18), lubricant hole in the body, vane slots in the shaft, fillets, chamfers and circular hole patterns.
 
-- Assembly mates: [TODO: how the assembly is constrained]
-- Interference check: [TODO: result]
-- Total mass: [TODO: value and material assumptions]
+## Tools
 
-## How to open
-
-- SolidWorks: open the `.SLDASM` file in `cad/native/` (SolidWorks [TODO: version] or newer).
-- Other CAD software: import the `.step` file from `cad/step/`.
-- Browser: click the `.stl` file in `cad/stl/` for the 3D preview.
-
-## Source and credit
-
-Design from the book cited above. Modeling, assembly and drawings by Felipe Martins. See the [main README](../README.md) for usage terms.
+SolidWorks
