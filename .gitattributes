@@ -1,0 +1,9 @@
+# Binary files: no text diff, no line-ending conversion
+*.sldprt binary
+*.sldasm binary
+*.slddrw binary
+*.stl binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.gif binary
