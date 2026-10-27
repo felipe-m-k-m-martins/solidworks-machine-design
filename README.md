@@ -1,4 +1,4 @@
-# SolidWorks Mechanical Projects
+# SolidWorks Machine Design
 
 3D CAD projects modeled in SolidWorks by Felipe Martins, Mechatronics Engineering student at UTFPR (Curitiba, Brazil), currently in a double diploma program at ENSTA Bretagne.
 
