@@ -1,6 +1,6 @@
 # Vane Compressor
 
-3D model, assembly and technical drawings of a rotary vane compressor ("Compressor de Palhetas") in SolidWorks.
+Complete 3D model of a vane compressor in SolidWorks: 12 parts, 1 assembly and 4 technical drawings, modeled from scratch following the machine design project in the book *Desenhista de Máquinas*.
 
 <!-- Add renders or screenshots here:
 ![Assembly](images/assembly.png)
