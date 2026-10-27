@@ -33,4 +33,4 @@ solidworks-machine-design/
 
 ## Attribution and usage
 
-The 3D models, assemblies and drawings are my own modeling work, shared for portfolio and educational purposes. The underlying designs come from a machine design book. This repository does not reproduce pages, figures, tables or text from the book. No license is granted for reuse or redistribution of the files. If you want to use them, please contact me.
+The 3D models, assemblies and drawings are my own modeling work, shared for portfolio and educational purposes. The underlying designs come from the book *Desenhista de Máquinas*. This repository does not reproduce pages, figures, tables or text from the book. No license is granted for reuse or redistribution of the files. If you want to use them, please contact me.
