@@ -1,6 +1,6 @@
 # Oil Pump
 
-3D model and assembly of an oil pump ("Bombinha de Óleo") in SolidWorks.
+Complete 3D model of an oil pump in SolidWorks: 11 parts and 1 assembly, modeled from scratch following the machine design project in the book *Desenhista de Máquinas*.
 
 <!-- Add a render or screenshot of the assembly here:
 ![Assembly](images/assembly.png)
