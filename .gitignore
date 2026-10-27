@@ -1,0 +1,12 @@
+# SolidWorks temporary and backup files
+~$*
+Backup of *
+*.bak
+*.tmp
+*.swp
+*.log
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
