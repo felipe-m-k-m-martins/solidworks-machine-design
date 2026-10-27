@@ -1,39 +1,36 @@
-# SolidWorks Machine Design
+# SolidWorks Mechanical Projects
 
-3D models and technical drawings of mechanical assemblies, modeled in SolidWorks from machine design projects in *[TODO: book title]* ([TODO: author], [TODO: publisher], [TODO: edition, year]).
+3D CAD projects modeled in SolidWorks by Felipe Martins, Mechatronics Engineering student at UTFPR (Curitiba, Brazil), currently in a double diploma program at ENSTA Bretagne.
 
-| Project | Preview | Description |
+| Project | Contents | Folder |
 |---|---|---|
-| [Oil pump](oil-pump/) | ![Oil pump](oil-pump/images/hero.png) | [TODO: one-line description] |
-| [Vane compressor](vane-compressor/) | ![Vane compressor](vane-compressor/images/hero.png) | [TODO: one-line description] |
+| Oil Pump | 11 parts + full assembly | [`oil-pump`](oil-pump) |
+| Vane Compressor | 12 parts + full assembly + 4 drawings (3 part drawings, 1 exploded view) | [`vane-compressor`](vane-compressor) |
 
-## About this repository
+## How to open the files
 
-Each project folder contains the full CAD package: native SolidWorks files, neutral exchange formats (STEP and STL), 2D technical drawings, a bill of materials and renders. The goal is to document the modeling work in a way that anyone can open, inspect and verify.
+Open the `.SLDASM` file of each project in SolidWorks with all files of that folder kept together. The assemblies and drawings look for their parts in the same folder, so do not move or rename files individually.
+
+File names are in Portuguese (original project language). Folder names and READMEs are in English.
 
 ## Repository structure
 
 ```
 solidworks-machine-design/
+├── README.md
+├── .gitattributes
+├── .gitignore
 ├── oil-pump/
-│   ├── cad/native/    SolidWorks parts and assembly
-│   ├── cad/step/      STEP export
-│   ├── cad/stl/       STL export
-│   ├── drawings/      PDF technical drawings
-│   ├── docs/          bill of materials and notes
-│   └── images/        renders, exploded and section views
-└── vane-compressor/   same layout
+│   ├── README.md
+│   ├── Montagem Bombinha De Óleo.SLDASM
+│   └── Peca N - <name>.SLDPRT
+└── vane-compressor/
+    ├── README.md
+    ├── Montagem.SLDASM
+    ├── Peca N - <name>.SLDPRT
+    └── *.SLDDRW
 ```
-
-## Tools
-
-- SolidWorks [TODO: version]
 
 ## Attribution and usage
 
-The 3D models, assemblies and drawings are my own modeling work, shared for portfolio and educational purposes. The underlying designs come from the book cited above. This repository does not reproduce pages, figures, tables or text from the book. No license is granted for reuse or redistribution of the files. If you want to use them, please contact me.
-
-## Author
-
-Felipe Martins, Mechatronics Engineering student at UTFPR (Curitiba, Brazil), double degree at ENSTA Bretagne (Brest, France) in autonomous robotics.
-[LinkedIn](https://www.linkedin.com/in/felipe-m-k-m-martins)
+The 3D models, assemblies and drawings are my own modeling work, shared for portfolio and educational purposes. The underlying designs come from a machine design book. This repository does not reproduce pages, figures, tables or text from the book. No license is granted for reuse or redistribution of the files. If you want to use them, please contact me.
