@@ -9,7 +9,7 @@ Complete 3D model of an oil pump in SolidWorks: 11 parts and 1 assembly, modeled
 ## Files
 
 - `Montagem Bombinha De Óleo.SLDASM`: full assembly (parts connected with concentric, coincident and parallel mates)
-- 11 part files, `Peca 1` to `Peca 10` and `Peca 12`
+- 11 part files, numbered 1 to 10 and 12 (named `Peca N` or `Peça N`, as in the original files)
 
 ## Parts and materials
 
