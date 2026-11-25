@@ -30,7 +30,7 @@ Materials are the ones assigned in each part file from the SolidWorks material l
 
 ## Modeling features
 
-Threaded holes, guide holes, chamfers, thread reliefs and circular hole patterns, with hole and thread sizes in inches (for example 1/2", 1", 1/4" and 3/16").
+Threaded holes, guide holes, chamfers, thread reliefs and a circular hole pattern. Hole and thread sizes are in inches (for example 1/2", 1", 1/4"-20, 3/16" and 1/16" guide holes), except for an M1.2 hole in the part 3 bushing.
 
 ## Tools
 

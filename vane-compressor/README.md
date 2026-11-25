@@ -15,7 +15,7 @@ Complete 3D model of a vane compressor in SolidWorks: 12 parts, 1 assembly and 4
 
 ## Parts and materials
 
-Materials are the ones assigned in each part file from the SolidWorks material library. The assembly uses three vanes (part 11), two nozzles (part 9) and socket head cap screws.
+Materials are the ones assigned in each part file from the SolidWorks material library. The assembly uses three vanes (part 11), two nozzles (part 9), two gaskets of part 8 and socket head cap screws. The spring (part 12) is modeled as a part but is not placed in the assembly.
 
 | Part | Name | English | Material |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Materials are the ones assigned in each part file from the SolidWorks material l
 
 ## Modeling features
 
-Helical spring, hexagonal nozzles with machined threads (M12 and M15 sketches), threaded holes (#10-24 and 5/16-18), lubricant hole in the body, vane slots in the shaft, fillets, chamfers and circular hole patterns.
+Helical spring, hexagonal nozzles with machined threads (M12 and M15 sketches), M42 thread on the gland, threaded holes (#10-24 and 5/16-18), lubricant hole in the body, vane slots in the shaft, fillets, chamfers and circular hole patterns.
 
 ## Tools
 
