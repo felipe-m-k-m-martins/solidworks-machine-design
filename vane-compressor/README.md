@@ -2,14 +2,11 @@
 
 Complete 3D model of a vane compressor in SolidWorks: 12 parts, 1 assembly and 4 technical drawings, modeled from scratch following the machine design project in the book *Desenhista de Máquinas*.
 
-<!-- Add renders or screenshots here:
-![Assembly](images/assembly.png)
-![Exploded view](images/exploded-view.png)
--->
+![Vane compressor, exploded view of the assembly in SolidWorks](images/exploded-view.jpg)
 
 ## Files
 
-- `Montagem.SLDASM`: full assembly, with an exploded view
+- `Montagem.SLDASM`: full assembly, with an exploded view. The socket head cap screws come from the SolidWorks Toolbox and are not in this folder: without Toolbox, SolidWorks recreates them on opening and some of their mates may report errors.
 - 12 part files: `Peca 1`, `Peca 3`, `Peca 5` to `Peca 14`
 - `Peça 1 - Tampa.SLDDRW`: cover drawing with section view
 - `Peça 14 - Corpo.SLDDRW`: body drawing with section and partial section views
@@ -41,4 +38,4 @@ Helical spring, hexagonal nozzles with machined threads (M12 and M15 sketches), 
 
 ## Tools
 
-SolidWorks
+SolidWorks (files saved with an Education license)

@@ -2,14 +2,13 @@
 
 Complete 3D model of an oil pump in SolidWorks: 11 parts and 1 assembly, modeled from scratch following the machine design project in the book *Desenhista de Máquinas*.
 
-<!-- Add a render or screenshot of the assembly here:
-![Assembly](images/assembly.png)
--->
+![Oil pump assembly, isometric view in SolidWorks](images/assembly.jpg)
 
 ## Files
 
 - `Montagem Bombinha De Óleo.SLDASM`: full assembly (parts connected with concentric, coincident and parallel mates)
 - 11 part files, numbered 1 to 10 and 12 (named `Peca N` or `Peça N`, as in the original files)
+- 7 hexalobular socket cheese head screws placed from the SolidWorks Toolbox. They are not in this folder and load only where Toolbox is installed.
 
 ## Parts and materials
 
@@ -35,4 +34,4 @@ Threaded holes, guide holes, chamfers, thread reliefs and circular hole patterns
 
 ## Tools
 
-SolidWorks
+SolidWorks (files saved with an Education license)

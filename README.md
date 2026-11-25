@@ -2,6 +2,10 @@
 
 3D CAD projects modeled in SolidWorks by Felipe Martins, Mechatronics Engineering student at UTFPR (Curitiba, Brazil), currently in a double diploma program at ENSTA Bretagne.
 
+| Oil pump | Vane compressor (exploded view) |
+|---|---|
+| ![Oil pump assembly](oil-pump/images/assembly.jpg) | ![Vane compressor exploded view](vane-compressor/images/exploded-view.jpg) |
+
 | Project | Contents | Folder |
 |---|---|---|
 | Oil Pump | 11 parts + full assembly | [`oil-pump`](oil-pump) |
@@ -22,6 +26,7 @@ solidworks-machine-design/
 ├── .gitignore
 ├── oil-pump/
 │   ├── README.md
+│   ├── images/
 │   ├── Montagem Bombinha De Óleo.SLDASM
 │   └── Peca/Peça N - <name>.SLDPRT
 └── vane-compressor/
