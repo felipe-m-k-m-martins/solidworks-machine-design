@@ -42,5 +42,5 @@ The 3D models, assemblies and drawings are my own modeling work, shared for port
 
 ## Author
 
-Felipe Martins, Mechatronics Engineering student at UTFPR, double degree at ENSTA Bretagne.
+Felipe Martins, Mechatronics Engineering student at UTFPR, double degree at ENSTA.
 [LinkedIn](https://www.linkedin.com/in/felipe-m-k-m-martins)
