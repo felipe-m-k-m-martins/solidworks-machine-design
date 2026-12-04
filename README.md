@@ -17,6 +17,26 @@ Open the `.SLDASM` file of each project in SolidWorks with all files of that fol
 
 File names are in Portuguese (original project language) and mix the spellings "Peca" and "Peça"; they were kept as they are so that the assemblies still find their parts. Folder names and READMEs are in English.
 
+## File report script
+
+`tools/sw_report.py` reads the SolidWorks files directly, without SolidWorks, and prints for each folder:
+
+- the components of each assembly with their instance count, marking the screws that come from the SolidWorks Toolbox and their size configuration;
+- the material assigned in each part file;
+- any part referenced by an assembly that is missing from the folder (the script then exits with status 1);
+- part files of the folder that no assembly uses.
+
+It needs only Python 3.10 or later, with no extra packages:
+
+```
+python tools/sw_report.py                 # both folders, plain text
+python tools/sw_report.py vane-compressor # one folder
+python tools/sw_report.py --markdown      # Markdown tables
+python -m unittest discover -s tools      # tests
+```
+
+The tests also run on GitHub Actions at every push. The script and its tests were added in December 2026, after the original project. They only read the files and do not change them. The format was worked out from the files in this repository (saved with a 2015 or later SolidWorks version), so files from other versions may not be read correctly.
+
 ## Repository structure
 
 ```
@@ -24,6 +44,10 @@ solidworks-machine-design/
 ├── README.md
 ├── .gitattributes
 ├── .gitignore
+├── .github/workflows/tests.yml
+├── tools/
+│   ├── sw_report.py
+│   └── test_sw_report.py
 ├── oil-pump/
 │   ├── README.md
 │   ├── images/
