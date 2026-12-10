@@ -32,10 +32,22 @@ It needs only Python 3.10 or later, with no extra packages:
 python tools/sw_report.py                 # both folders, plain text
 python tools/sw_report.py vane-compressor # one folder
 python tools/sw_report.py --markdown      # Markdown tables
-python -m unittest discover -s tools      # tests
+python -m unittest discover -s tools      # tests of both scripts
 ```
 
 The tests also run on GitHub Actions at every push. The script and its tests were added in December 2026, after the original project. They only read the files and do not change them. The format was worked out from the files in this repository (saved with a 2015 or later SolidWorks version), so files from other versions may not be read correctly.
+
+## Preview image script
+
+`tools/sw_preview.py` extracts the preview images that SolidWorks stores inside each file: the 640x480 thumbnail of every part, assembly and drawing, and the image of each drawing sheet. It writes them as PNG files to `previews/<folder>/`, together with `previews/index.md`, a gallery that shows them side by side. This makes it possible to look at every part and drawing without SolidWorks. The `previews/` folder is not committed.
+
+```
+python tools/sw_preview.py                  # both folders -> previews/
+python tools/sw_preview.py oil-pump         # one folder
+python tools/sw_preview.py --out /tmp/prev  # another output folder
+```
+
+It uses the same section reader as `sw_report.py` and needs no extra packages. It exits with status 1 if a file has no preview stored. The images are the ones SolidWorks saved with the files, so they show each model as it was last saved. This script and its tests were added in December 2026, after the original project, and only read the files.
 
 ## Repository structure
 
@@ -47,7 +59,9 @@ solidworks-machine-design/
 ├── .github/workflows/tests.yml
 ├── tools/
 │   ├── sw_report.py
-│   └── test_sw_report.py
+│   ├── sw_preview.py
+│   ├── test_sw_report.py
+│   └── test_sw_preview.py
 ├── oil-pump/
 │   ├── README.md
 │   ├── images/

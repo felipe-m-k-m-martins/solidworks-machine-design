@@ -16,3 +16,5 @@ jobs:
         run: python -m unittest discover -s tools -v
       - name: Check assembly references
         run: python tools/sw_report.py
+      - name: Extract preview images
+        run: python tools/sw_preview.py --out "$RUNNER_TEMP/previews"

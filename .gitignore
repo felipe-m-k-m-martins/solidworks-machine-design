@@ -10,3 +10,7 @@ Backup of *
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Output of tools/sw_preview.py and Python cache
+previews/
+__pycache__/
