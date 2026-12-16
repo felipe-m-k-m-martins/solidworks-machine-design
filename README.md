@@ -32,7 +32,7 @@ It needs only Python 3.10 or later, with no extra packages:
 python tools/sw_report.py                 # both folders, plain text
 python tools/sw_report.py vane-compressor # one folder
 python tools/sw_report.py --markdown      # Markdown tables
-python -m unittest discover -s tools      # tests of both scripts
+python -m unittest discover -s tools      # tests of all scripts
 ```
 
 The tests also run on GitHub Actions at every push. The script and its tests were added in December 2026, after the original project. They only read the files and do not change them. The format was worked out from the files in this repository (saved with a 2015 or later SolidWorks version), so files from other versions may not be read correctly.
@@ -49,6 +49,18 @@ python tools/sw_preview.py --out /tmp/prev  # another output folder
 
 It uses the same section reader as `sw_report.py` and needs no extra packages. It exits with status 1 if a file has no preview stored. The images are the ones SolidWorks saved with the files, so they show each model as it was last saved. This script and its tests were added in December 2026, after the original project, and only read the files.
 
+## Drawing script
+
+`tools/sw_drawings.py` reads the drawing files (`.SLDDRW`) without SolidWorks and prints, for each drawing, its sheets with paper size and scale, its views with the sheet they are on, and the model file each view shows. It also says whether that model file name is in the same folder as the drawing, and when it is not, which file of the folder has the same part number. Only file names are printed, not the full paths stored in the drawings.
+
+```
+python tools/sw_drawings.py                  # both folders, plain text
+python tools/sw_drawings.py --markdown       # Markdown table
+python tools/sw_drawings.py --strict         # exit status 1 if a model file name is not in the folder
+```
+
+On the current files it reports the exploded view on an A3 sheet at 1:10 showing `Montagem.SLDASM`, and the three part drawings on A4 (1:1 and 2:1) and A3 (1:2) sheets. The three part drawings store model file names that differ from the part files of the folder (for example `Peça 1_Tampo.SLDPRT` instead of `Peca 1 - Tampa.SLDPRT`); the script lists the part file with the same number next to each one. This script and its tests were added in December 2026, after the original project, and only read the files.
+
 ## Repository structure
 
 ```
@@ -60,8 +72,10 @@ solidworks-machine-design/
 ├── tools/
 │   ├── sw_report.py
 │   ├── sw_preview.py
+│   ├── sw_drawings.py
 │   ├── test_sw_report.py
-│   └── test_sw_preview.py
+│   ├── test_sw_preview.py
+│   └── test_sw_drawings.py
 ├── oil-pump/
 │   ├── README.md
 │   ├── images/
